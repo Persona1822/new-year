@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090304">
+
+    <title>For My Cutiepie Mommy ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="hearts-container" id="hearts"></div>
+
+
+    <!-- SCREEN 1: WELCOME -->
+
+    <section class="screen hero active" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                A LITTLE SURPRISE FOR MY FAVOURITE GIRL
+            </p>
+
+            <h1>
+                Hey,<br>
+                <span>Cutiepie Mommy</span>
+            </h1>
+
+            <div class="heart-divider">♥</div>
+
+            <p class="hero-text">
+                Before we step into another year,<br>
+                your cute baby has something special<br>
+                waiting just for you...
+            </p>
+
+            <button class="main-btn" onclick="goTo('intro')">
+                Open Your Surprise ❤️
+            </button>
+
+            <p class="bottom-note">
+                ONLY FOR MY CUTIEPIE MOMMY
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 2: INTRODUCTION -->
+
+    <section class="screen" id="intro">
+
+        <div class="content-box reveal">
+
+            <p class="eyebrow">FROM YOUR CUTE BABY, WITH LOVE</p>
+
+            <h2>One More Year With You...</h2>
+
+            <p class="paragraph">
+                Sometimes I wonder how one person can
+                become such a beautiful part of someone's life.
+                And then I think about you.
+            </p>
+
+            <h2 class="special-text">
+                My Cutiepie Mommy ❤️
+            </h2>
+
+            <p class="paragraph">
+                You have a place in my heart that nobody
+                else could ever replace. Your existence
+                makes my world a little warmer, my days
+                a little brighter and my future a little
+                more beautiful.
+            </p>
+
+            <p class="paragraph">
+                And if there is one thing I want from
+                the coming year, it is to make more
+                memories, share more smiles and keep
+                falling in love with you.
+            </p>
+
+            <button class="main-btn" onclick="goTo('letter')">
+    Read My Letter 💌
+</button>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- SCREEN 4: LOVE LETTER -->
+
+    <section class="screen" id="letter">
+
+        <div class="content-box reveal">
+
+            <p class="eyebrow">
+                SOMETHING I NEVER WANT YOU TO FORGET
+            </p>
+
+            <h2>A Letter For You</h2>
+
+            <p class="paragraph">
+                I have a few things I've been wanting
+                to tell you...
+            </p>
+
+
+            <!-- ENVELOPE -->
+
+            <div class="envelope-area"
+                 onclick="openLetter()"
+                 onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLetter();}"
+                 id="envelopeArea"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Open your love letter">
+
+                <div class="envelope" id="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-paper">
+
+                        <span>My Dearest ❤️</span>
+
+                        <p>
+                            You've made my world more beautiful...
+                        </p>
+
+                        <small>With love, always.</small>
+
+                    </div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-front">
+                        <span>For You ❤️</span>
+                    </div>
+
+                </div>
+
+                <p class="tap-note" id="tapNote">
+                    Tap the envelope to open your letter
+                </p>
+
+            </div>
+
+
+            <!-- PERSONAL LETTER -->
+
+            <div class="letter-message" id="letterMessage">
+
+                <h3>To kaisi hai meri dilruba, ❤️</h3>
+
+                <p>
+                    ab apse kya hi khna apko to
+                    pta hi hoga ki mai apse kitna pyaar karta hu
+                    pr fir bhi ek bar aur apni dil ki 
+                    bat apko btana chahunga ki mai apse kitna pyaar karta hu
+                </p>
+
+                <p>
+                    aap meri life me wo khas insan ban chuke ho
+                    jiske bare me sochne se hi meri zindagi me khushi aa jati hai
+                    like yrr mera dimag to like din ka ahde se jyada time
+                    apke bare me hi sochne me lga rhta hai
+                </p>
+
+                <p>
+                    pta hai mere sath to esa hota hai ki 
+                    jo bhi mere sath hota hai daily life me 
+                    usme bhi main yahi sochta hu ki ki aap sath rhte
+                    to esa hota esa hota 
+                </p>
+
+                <p>
+                    main ye kh rha ki ab meri life me apke siwa
+                    kisi aur ke ane ka chance hi nhi hai yrr
+                    like i am literrally addicted to you 
+                    i cant even think a day without you and i also dont want
+                    ki esa bhi koi din aye.
+                </p>
+
+                <p>
+                    i just want to thank you for coming to my life
+                    apke ane se to mujhe zindagi ki sbse pyaari 
+                    feelings ka ehsaas hua hai like love, care, happiness,
+                    comfort, peace and many more feelings jo mai shayad
+                    hi feel kr pata agar aap na ate.
+                </p>
+                     pta hai kbhi kbhi to apse milne ka
+                     apse mil kr baten krne ka bahut mn krta hai
+                     pr pyaar esi chuz hai ki intejaar bhi sikha deti hai
+                <p>
+                    if bar milunga to please hug aur kis krlene dena babe
+                    bahut jyada miss kr rha apkooo
+                    akhiri me to bs itna khna chahunga
+                </p>
+
+                <p>
+                    YOUR ARE MY LIFE LITERALLY LIFE
+                    kyunki apkke bina main apni life imagine nhi kr pata ab.
+                    i know age syd ese bhi log aye jo apko care den pyaar den
+                    but ye main proudly kh skta hun mujhse jyada pyaar nhi kr payega apko
+                    "I LOVE U"  the most in this world.
+                    and ya HAPPY NEW YEAR SWEETHEART.
+              </p>
+
+
+                <h3 class="signature">
+                    Forever yours,<br>
+                    Your Cute Baby ❤️
+                </h3>
+
+            </div>
+
+
+            <button class="main-btn next-letter"
+                    id="letterNext"
+                    onclick="goTo('newyear')">
+
+                One Last Surprise ✨
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 5: NEW YEAR -->
+
+    <section class="screen newyear-screen" id="newyear">
+
+        <div class="content-box reveal">
+
+            <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+
+            <h1 class="year-title">
+                Hello, <span>2027</span>
+            </h1>
+
+            <p class="paragraph">
+                A new year. New dreams.
+                And hopefully a million more memories with you.
+            </p>
+
+
+            <!-- COUNTDOWN -->
+
+            <div class="countdown-box" id="countdownBox">
+
+                <div class="time-unit">
+                    <span id="days">00</span>
+                    <small>DAYS</small>
+                </div>
+
+                <div class="time-unit">
+                    <span id="hours">00</span>
+                    <small>HOURS</small>
+                </div>
+
+                <div class="time-unit">
+                    <span id="minutes">00</span>
+                    <small>MINUTES</small>
+                </div>
+
+                <div class="time-unit">
+                    <span id="seconds">00</span>
+                    <small>SECONDS</small>
+                </div>
+
+            </div>
+
+            <p class="countdown-caption" id="countdownCaption">
+                Counting down to a beautiful new beginning...
+            </p>
+
+
+            <button class="main-btn" onclick="celebrate()">
+                Make A Wish With Me ❤️
+            </button>
+
+
+            <!-- FINAL SURPRISE -->
+
+            <div id="finalMessage" class="final-message">
+
+                <p class="eyebrow">A PROMISE FROM MY HEART</p>
+
+                <h2>
+                    Happy New Year,<br>
+                    Cutiepie Mommy!
+                </h2>
+
+                <div class="big-heart">❤️</div>
+
+                <p class="paragraph">
+                    A new year is beginning, and I have
+                    a thousand wishes for us.
+                </p>
+
+                <h3>
+                    More memories.<br>
+                    More laughter.<br>
+                    More adventures.<br>
+                    More reasons to love each other.
+                </h3>
+
+                <p class="paragraph">
+                    And when December comes again,
+                    I hope I'll still be right here,
+                    looking at you and feeling lucky
+                    that I get to spend another year
+                    with my favourite girl.
+                </p>
+
+                <h3>
+                    2027, 2028, 2029...<br>
+                    Every New Year, I choose you. ❤️
+                </h3>
+
+                <p class="forever">
+                    I LOVE YOU, CUTIEPIE MOMMY.
+                </p>
+
+                <p class="paragraph">
+                    With all my heart,<br>
+                    Your Cute Baby ❤️
+                </p>
+
+                <button class="main-btn" onclick="restartWebsite()">
+                    Let's Relive Our Story ↻
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>MADE WITH LOVE, JUST FOR YOU ❤️</p>
+
+        <span>© 2027 • OUR LITTLE UNIVERSE</span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
